@@ -23,8 +23,6 @@ Coding Languages:
 ● css
 ● Javascript
 ● Python
-● Pyscript
-● Packages: Pandas, numpy, Selenium,
-Beautiful Soup, Pyodide
+● Packages: Pandas, Selenium, Beautiful Soup,
 
 
